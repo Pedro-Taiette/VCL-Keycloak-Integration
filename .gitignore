@@ -1,0 +1,37 @@
+# Delphi Compiled Files
+*.dcu
+*.dcp
+*.dpl
+*.bpl
+*.bpi
+*.lib
+*.obj
+*.o
+*.stat
+*.ethereal
+*.vlb
+
+# Executables and Binaries (should be built from source)
+*.exe
+*.dll
+*.so
+*.apk
+*.app
+
+# Delphi Project Files (User specific)
+*.~*
+*.local
+*.identcache
+*.projdata
+*.tether
+*.otares
+
+# Build Output Folders
+__recovery/
+Win32/
+Win64/
+DCU/
+
+# Docker/Database Persistence (Important!)
+postgres_data/
+KeycloakDelphiCache/
